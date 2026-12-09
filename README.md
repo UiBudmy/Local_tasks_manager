@@ -16,7 +16,6 @@ A simple web-based task management application developed using HTML, CSS, and Ja
 - CSS3
 - JavaScript (Vanilla JS)
 
-## Project Structure
 
 ## Purpose
 
