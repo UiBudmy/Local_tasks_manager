@@ -18,21 +18,6 @@ A simple web-based task management application developed using HTML, CSS, and Ja
 
 ## Project Structure
 
-├── HTML/
-│   ├── index.html
-│   ├── login.html
-│   ├── signin.html
-│   ├── account.html
-│   └── admin.html
-├── SCRIPT/
-│   ├── script.js
-│   ├── loginscript.js
-│   ├── signinscript.js
-│   ├── accountpgscript.js
-│   └── adminscript.js
-├── Images/
-└── style.css
-
 ## Purpose
 
 The project was created to practice front-end web development, user authentication, and basic task management functionality.
