@@ -12,9 +12,9 @@ A simple web-based task management application developed using HTML, CSS, and Ja
 
 ## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla JS)
+- HTML
+- CSS
+- JavaScript
 
 
 ## Purpose
